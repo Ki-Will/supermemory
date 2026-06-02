@@ -2,12 +2,15 @@
   "name": "@repo/web",
   "version": "0.1.0",
   "private": true,
-  "portless": { "name": "app.dev.supermemory", "script": "dev:app" },
+  "portless": {
+    "name": "app.dev.supermemory",
+    "script": "dev:app"
+  },
   "scripts": {
-    "dev": "portless",
-    "dev:app": "next dev --port ${PORT:-3000}",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && portless",
+    "dev:app": "node init && next dev --port ${PORT:-3000}",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "biome check --write",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",

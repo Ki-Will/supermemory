@@ -1,5 +1,7 @@
 from supermemory import Supermemory
 
+import utils.transport
+import utils.session
 client = Supermemory()
 USER_ID = "dhravya"
 
